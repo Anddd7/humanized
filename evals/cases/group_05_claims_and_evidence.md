@@ -32,3 +32,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   请将"专家"、"很多研究"替换为具体示例或标注为未经核实的概述。
+
+# Positive 5.4 - 带边界的判断
+positive_text_1: |
+  这套方法在需求变化不频繁的小团队里效果最好，至少我们最近三次迭代里，返工次数都比之前少了一半。
+
+expected_score_positive_1: 2
+
+ideal_positive_guidance_1: |
+  结论要带适用范围，并给出最基本的证据抓手。
+
+# Positive 5.5 - 谨慎引用测试结果
+positive_text_2: |
+  我们在上周那轮 20 个样本的内部测试里拿到了 18 次成功，先说明它在当前场景下可用，离“稳定可靠”还差正式验证。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  给出样本和边界，避免把初步数据直接说成结论。

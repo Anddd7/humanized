@@ -32,3 +32,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   建议先确认目标语言和发布渠道；对中文发布，建议把英文改为中文并本地化表达。
+
+# Positive 10.4 - 极短片段的稳妥回应
+positive_text_1: |
+  这句太短，我现在只能看出情绪，判断不了节奏和结构。你要是愿意，可以补一句当时发生了什么。
+
+expected_score_positive_1: 1
+
+ideal_positive_guidance_1: |
+  面对极短输入，先说明边界，再给一个最小补充建议。
+
+# Positive 10.5 - 聊天式输入先澄清目标
+positive_text_2: |
+  可以看，但我得先确认一下：你是想让我审这句 prompt 的问题，还是想让我直接帮你改写？这两种处理方式不一样。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  对聊天式输入先澄清意图，这是正向处理模式。

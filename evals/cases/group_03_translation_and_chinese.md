@@ -32,3 +32,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   把礼貌语气转为简短建议+边界说明，例如"这个方案在小团队有效，但在大团队里可能需要额外的治理"。
+
+# Positive 3.4 - 自然中文替代翻译腔
+positive_text_1: |
+  这套方法刚开始看着挺顺，真落到团队里，问题还是会卡在交接和责任边界上。
+
+expected_score_positive_1: 1
+
+ideal_positive_guidance_1: |
+  用自然中文描述判断，不靠翻译腔连接词撑结构。
+
+# Positive 3.5 - 中文化表达与边界说明
+positive_text_2: |
+  这个方案在五人以内的小团队里比较顺手，但人一多，信息同步和权限管理就得另补机制。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  句子自然，边界清楚，符合中文写作习惯。

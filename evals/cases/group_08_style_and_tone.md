@@ -32,3 +32,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   建议把部分条目以生动场景或短句断裂处理，形成节奏感。
+
+# Positive 8.4 - 有温度但不过火
+positive_text_1: |
+  这东西第一次用的时候确实让我眼前一亮，但冷静下来再看，它最值钱的还是替我省掉了那些机械重复的步骤。
+
+expected_score_positive_1: 2
+
+ideal_positive_guidance_1: |
+  有情绪起伏，但不靠粗口堆效果。
+
+# Positive 8.5 - 冷静里带作者视角
+positive_text_2: |
+  测下来它的性能基本达标，不过真正让我愿意继续用的，不是数字本身，而是它没有在关键步骤上拖后腿。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  允许理性语气，但最好加一层作者判断，减少 AI 汇报感。

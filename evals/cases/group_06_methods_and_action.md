@@ -32,3 +32,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   建议加上适用条件/学习曲线说明，并给出最低可行验证方法（MVP）以降低承诺强度。
+
+# Positive 6.4 - 方法论落到动作
+positive_text_1: |
+  如果你想先试这套流程，今天就做一件事：把最近一周最常返工的环节单独记下来。顺着这条线看，问题通常比“整体效率低”具体得多。
+
+expected_score_positive_1: 2
+
+ideal_positive_guidance_1: |
+  方法论要给出立刻能执行的动作，而不是只讲原则。
+
+# Positive 6.5 - 说明适用边界
+positive_text_2: |
+  这套做法更适合任务链短、决策人少的团队。要是你的协作链条很长，先拿一个小项目试，不要一上来全量切换。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  行动建议要同时交代适用范围和试运行方式。

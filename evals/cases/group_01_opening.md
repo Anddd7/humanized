@@ -34,3 +34,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   保留口语化的短句同时，添加一句补充性的细节，使读者产生"然后呢"的好奇心，例如"事情是这样的：上周我在地铁里看到……"。
+
+# Positive 1.4 - 具体场景开头
+positive_text_1: |
+  周二凌晨两点，我盯着那份被改了七版的汇报，才意识到问题不在写得不够长，而在第一句一直没落地。
+
+expected_score_positive_1: 2
+
+ideal_positive_guidance_1: |
+  这是推荐开头：具体时间、具体动作、具体困惑同时出现，读者能立刻进入场景。
+
+# Positive 1.5 - 口语化但不空泛
+positive_text_2: |
+  说实话，我原本以为这只是个小改动，结果真动手时，第一步就卡在最不起眼的权限设置上。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  保留口语转场，同时给出一个明确的动作点，避免宏大背景或模板化开头。

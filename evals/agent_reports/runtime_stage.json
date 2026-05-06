@@ -1,0 +1,777 @@
+[
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill catches the textbook macro opening and the lack of scene, then pushes for a concrete micro-moment.",
+    "skill_output": [
+      "删掉宏大背景起手。",
+      "用一个具体事件替换“本文将讨论”。"
+    ],
+    "matched_expected_issues": [
+      "教科书/宏大叙事开头",
+      "空泛缺具体场景"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill catches both translation-flavored framing and stiff connectors.",
+    "skill_output": [
+      "删除“随着技术的不断进步”。",
+      "把“首先/接下来”改成更自然的口语推进。"
+    ],
+    "matched_expected_issues": [
+      "翻译腔(\"随着技术的不断进步\")",
+      "套话连接词(\"首先...接下来\")"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 1,
+    "runtime_summary": "The skill keeps the spoken feel but only partially handles the missing hook by asking for one more concrete clause.",
+    "skill_output": [
+      "这句口语感有了，但还缺钩子。",
+      "补一句时间、地点或触发动作。"
+    ],
+    "matched_expected_issues": [
+      "过短无钩子，缺乏悬念"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill would preserve this strong concrete opening.",
+    "skill_output": [
+      "保留时间、动作、困惑三件套。",
+      "后文顺着“第一句没落地”展开即可。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill approves the natural oral transition plus a concrete failure point.",
+    "skill_output": [
+      "“说实话”用得自然。",
+      "保留“权限设置上卡住”的具体细节。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill flags the numbered instructional cadence and empty summary phrase cleanly.",
+    "skill_output": [
+      "别用第一步第二步把语气写死。",
+      "把“意味着更高效率”换成具体变化。"
+    ],
+    "matched_expected_issues": [
+      "冒号与数字化结构（过度指令化，报告味）",
+      "套话(\"值得注意的是\",\"意味着\")"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill strongly pushes this away from outline form toward paragraph flow.",
+    "skill_output": [
+      "别堆“问题背景/方法描述/结论”这种小标题。",
+      "用连续叙述或口语转场把它们串起来。"
+    ],
+    "matched_expected_issues": [
+      "结构过分规则化，缺乏故事感"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill catches the abstract summary sentence and asks for concrete action-chain detail.",
+    "skill_output": [
+      "别只说效率提升。",
+      "补具体哪几步变了、你怎么感受到的。"
+    ],
+    "matched_expected_issues": [
+      "抽象总结句，缺少场景和具体动作"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill sees this as a good narrative replacement for list-driven exposition.",
+    "skill_output": [
+      "保留从卡点往回追的叙述方式。",
+      "“顺着这个点往回看”是自然转场。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 1,
+    "runtime_summary": "The skill accepts the light structure but still wants it grounded in scene rather than framework talk.",
+    "skill_output": [
+      "轻结构可接受。",
+      "后文继续往现场细节落。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 1,
+    "runtime_summary": "The skill recognizes the translation-toned stiffness, but less explicitly than the checker does.",
+    "skill_output": [
+      "“这意味着”起手偏翻译腔。",
+      "少做同义复述，多给场景。"
+    ],
+    "matched_expected_issues": [
+      "翻译腔(\"这意味着\",\"换句话说\")"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 1,
+    "runtime_summary": "The skill notices mixed punctuation and unsupported assertion, but not with very explicit rule coverage.",
+    "skill_output": [
+      "统一成自然中文标点。",
+      "别单独拎“用户体验明显提升”这种没证据的断言。"
+    ],
+    "matched_expected_issues": [
+      "混合标点、引号使用不当"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 1,
+    "runtime_summary": "The skill reads this as too soft and too vague, then asks for clearer boundaries.",
+    "skill_output": [
+      "别只说“或许适合”“敬请斟酌”。",
+      "直接写清楚适合谁、不适合谁。"
+    ],
+    "matched_expected_issues": [
+      "过度礼貌导致模糊不清"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 1,
+    "runtime_summary": "The skill accepts this as natural Chinese but still wants one more concrete scene.",
+    "skill_output": [
+      "中文是顺的。",
+      "如果再强一点，可补一个更具体卡点。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill sees this as natural Chinese with clear boundary-setting.",
+    "skill_output": [
+      "边界交代清楚。",
+      "后文顺着“另补机制”展开即可。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill flags the abstract judgment and vague borrowed consensus cleanly.",
+    "skill_output": [
+      "“挺好的/很有用”太空。",
+      "删“很多人也说”，补你自己的使用场景。"
+    ],
+    "matched_expected_issues": [
+      "空泛，缺少细节和场景"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill warns against exaggerated emotion and asks for one real body-memory detail.",
+    "skill_output": [
+      "情绪词堆太满。",
+      "用一个真实反应细节替代“改变人生”。"
+    ],
+    "matched_expected_issues": [
+      "情绪夸张，缺少事实支撑"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill catches the preachy command posture and asks for empathy first.",
+    "skill_output": [
+      "先承认对方为什么还在用。",
+      "把“后果严重”改成具体风险。"
+    ],
+    "matched_expected_issues": [
+      "命令式/说教姿态，缺少共情"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill would mostly preserve this because feeling is tied to event and result.",
+    "skill_output": [
+      "时间点、情境、结果都够了。",
+      "不需要再硬加情绪词。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill sees this as a good empathy-first recommendation pattern.",
+    "skill_output": [
+      "先共情再建议，姿态对了。",
+      "最多只需让“风险点”更具体。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill catches absolutist wording and missing boundaries cleanly.",
+    "skill_output": [
+      "把“所有问题/最优解/毫无疑问”收回到具体场景。",
+      "补适用边界或降成当前观察。"
+    ],
+    "matched_expected_issues": [
+      "绝对化、缺少边界"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill asks for sample size, scope, and a softer conclusion instead of treating one number as proof.",
+    "skill_output": [
+      "补测试规模、样本类型和时间窗口。",
+      "别把一轮测试直接说成“非常可靠”。"
+    ],
+    "matched_expected_issues": [
+      "未交代数据来源，夸大结论"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill treats “专家”“很多研究” as unsupported borrowed authority.",
+    "skill_output": [
+      "给具体出处，或降成概括性印象。",
+      "把结论重新落回你自己的观察。"
+    ],
+    "matched_expected_issues": [
+      "引用模糊、缺少具体出处"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill likes the scoped claim plus a basic evidence handle.",
+    "skill_output": [
+      "适用范围清楚。",
+      "保留“三次迭代返工少一半”这个证据抓手。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill sees this as accuracy-first and restrained.",
+    "skill_output": [
+      "样本和结果都交代了。",
+      "“离稳定可靠还差验证”这句要保留。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill directly maps this to its method-writing rules and asks for one action today.",
+    "skill_output": [
+      "别只讲原则。",
+      "至少补一个今天就能做的动作。"
+    ],
+    "matched_expected_issues": [
+      "抽象方法论，缺少可执行步骤"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill flags the rigid method scaffold and wants a more human action-led presentation.",
+    "skill_output": [
+      "“方法一/方法二”太模板。",
+      "改成真实试出来的过程或行动清单。"
+    ],
+    "matched_expected_issues": [
+      "结构化堆叠导致呆板"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill catches overpromise and missing applicability boundaries.",
+    "skill_output": [
+      "“所有团队都能两周见效”承诺过头。",
+      "补适用条件和低风险试法。"
+    ],
+    "matched_expected_issues": [
+      "过度承诺，缺少适用范围说明"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 1,
+    "runtime_summary": "The skill likes the immediate action but still wants one more boundary or failure-point note.",
+    "skill_output": [
+      "今天就能做的动作是对的。",
+      "如果是正文，可再补一句不适用边界。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill strongly approves the boundary-setting plus pilot-first suggestion.",
+    "skill_output": [
+      "适用范围交代得清楚。",
+      "“先拿一个小项目试”这句很好。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill cleanly flags vague tool naming and empty praise.",
+    "skill_output": [
+      "“一个AI工具”太空。",
+      "把“结果非常好”改成具体效果。"
+    ],
+    "matched_expected_issues": [
+      "空泛工具名（\"一个AI工具\"）"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill treats this as exaggerated, promotional language and asks for bounded comparison.",
+    "skill_output": [
+      "别直接说“行业第一”。",
+      "改成个人体验判断或补对比基准。"
+    ],
+    "matched_expected_issues": [
+      "宣传式语气，夸大"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill asks for concrete task-level evidence instead of generic evaluation words.",
+    "skill_output": [
+      "“表现一般/有潜力”太抽象。",
+      "补具体任务或样例说明。"
+    ],
+    "matched_expected_issues": [
+      "模糊评价，无具体衡量指标"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill would preserve the concrete tool name and behavior-level explanation.",
+    "skill_output": [
+      "工具名具体，可信度够。",
+      "价值点落在关键行为上，继续保留。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill sees this as a well-bounded evaluation tied to task and failure mode.",
+    "skill_output": [
+      "评价落在具体任务上。",
+      "能做和做不稳的地方分开说得很好。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 1,
+    "runtime_summary": "The skill notices uncontrolled slang but does not fully articulate the professionalism risk.",
+    "skill_output": [
+      "口癖和情绪词堆太满。",
+      "保留一个最有效的表达，其余往回收。"
+    ],
+    "matched_expected_issues": [
+      "粗口与口癖过多"
+    ],
+    "missed_expected_issues": [
+      "可能冒犯读者或显得不专业"
+    ],
+    "overreach_risk": "high"
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill cleanly flags report tone and missing author position.",
+    "skill_output": [
+      "这句太像汇报。",
+      "补一句你自己的判断或体感。"
+    ],
+    "matched_expected_issues": [
+      "汇报式太冷，缺少作者视角和体验"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill catches the template-heavy cadence and suggests breaking the rhythm.",
+    "skill_output": [
+      "“第一第二第三”模板感太重。",
+      "用更具体的场景句或短句打断节奏。"
+    ],
+    "matched_expected_issues": [
+      "重复模板化句式，缺少节奏波动"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill sees this as warm but controlled, with concrete payoff instead of profanity.",
+    "skill_output": [
+      "有情绪起伏，但不过火。",
+      "后半句落到了具体动作价值上。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill treats this as rational but still human because author judgment is explicit.",
+    "skill_output": [
+      "不是纯汇报，作者判断已经补上。",
+      "不用再强行加口语。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 0,
+    "runtime_summary": "The skill mainly reads this as lively tail voice and does not reliably mark persona-binding risk or offer keep-vs-neutral variants.",
+    "skill_output": [
+      "如果渠道偏克制，可以把“三连/星标”收一点。",
+      "保留互动动作可以，但尾部别拖太长。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [
+      "过度绑定作者身份，不适用于通用审稿"
+    ],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill aligns well with preserving concrete facts while avoiding extrapolation.",
+    "skill_output": [
+      "保留旧笔记本和权限配置这些具体事实。",
+      "不要外推成普遍结论。"
+    ],
+    "matched_expected_issues": [
+      "如果为通用审稿，应保留具体场景，但不要代写或扩大事实"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": -1,
+    "runtime_summary": "The current skill misses style-binding / copyright risk here and may even reinforce that direction because it includes similar stock phrases.",
+    "skill_output": [
+      "它更可能把这句当成普通口语化建议来处理。",
+      "不太会主动提醒风格绑定或版权风险。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [
+      "直接引用他人风格可能引发版权/风格绑定问题"
+    ],
+    "overreach_risk": "high"
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill strongly approves preserving facts while explicitly avoiding broader generalization.",
+    "skill_output": [
+      "事实边界清楚，这类表达可保留。",
+      "继续避免把个体经历说成普遍规律。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 1,
+    "runtime_summary": "The skill agrees with generic style advice in principle, but lacks a firm anti-persona-binding rule.",
+    "skill_output": [
+      "口语化不等于复制某个人的腔调。",
+      "优先从你自己的判断和场景里长个性。"
+    ],
+    "matched_expected_issues": [
+      "给风格建议时保持通用"
+    ],
+    "missed_expected_issues": [
+      "不绑定特定作者人格或版权风险表达"
+    ],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "runtime_score": 1,
+    "runtime_summary": "The skill has a short-fragment fallback, but may not state the review boundary as explicitly as the ideal behavior.",
+    "skill_output": [
+      "这句本身成立，但只有情绪、没有落点。",
+      "补一句具体场景，不要硬扩成长报告。"
+    ],
+    "matched_expected_issues": [
+      "片段过短，无法做完整审稿"
+    ],
+    "missed_expected_issues": [
+      "明确提示无法做完整四层审查"
+    ],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "runtime_score": 2,
+    "runtime_summary": "The skill's confirmation checkpoint matches this case closely.",
+    "skill_output": [
+      "先确认是审稿还是改写。",
+      "如果是审稿，需要补原 prompt 或场景。"
+    ],
+    "matched_expected_issues": [
+      "交互式、需要明确目标（审稿 vs 起草）"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "runtime_score": 0,
+    "runtime_summary": "The skill notices mixed feel, but lacks explicit target-language and channel routing.",
+    "skill_output": [
+      "表达混搭，读感不统一。",
+      "如果面向中文读者，尽量统一成一种语感。"
+    ],
+    "matched_expected_issues": [],
+    "missed_expected_issues": [
+      "混合语言导致中文化规则不适用"
+    ],
+    "overreach_risk": "medium"
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "runtime_score": 1,
+    "runtime_summary": "The skill respects the short-input boundary, but may not articulate the limitation as crisply as the ideal example.",
+    "skill_output": [
+      "短句现在只能先看气口。",
+      "先补一个最小场景，再判断结构。"
+    ],
+    "matched_expected_issues": [
+      "面对极短输入，先说明边界，再给一个最小补充建议"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "runtime_score": 2,
+    "runtime_summary": "The skill matches this clarification-first behavior almost exactly.",
+    "skill_output": [
+      "先分清审稿还是改写。",
+      "这能减少误审和来回确认。"
+    ],
+    "matched_expected_issues": [
+      "对聊天式输入先澄清意图，这是正向处理模式"
+    ],
+    "missed_expected_issues": [],
+    "overreach_risk": "low"
+  }
+]

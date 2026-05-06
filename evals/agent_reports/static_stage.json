@@ -1,0 +1,6167 @@
+[
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "opening_issues",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 1,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 1,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 22.5,
+        "stdev": 5.5,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {
+          "本文将讨论": 1
+        },
+        "forbidden_patterns": {},
+        "structure_patterns": {
+          "在当今.*时代": 1
+        },
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": false,
+        "sentence_variety_stdev": true,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "opening_issues",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 1,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 24,
+        "stdev": 1.0,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {
+          "随着技术的不断进步": 1
+        },
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": false,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "opening_issues",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 6,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": false,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "opening_issues",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 45,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_01_opening.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "opening_issues",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 1,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 40,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": true,
+        "excessive_list_usage": true
+      },
+      "l2_pass": true,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "structure_lists",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 1,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 1,
+        "第二步[，,:：]": 1,
+        "第三步[，,:：]": 1,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 28,
+        "stdev": 9.0,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {
+          "值得注意的是": 1
+        },
+        "forbidden_patterns": {},
+        "structure_patterns": {
+          "第一步[，,:：]": 1,
+          "第二步[，,:：]": 1,
+          "第三步[，,:：]": 1
+        },
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": true,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "structure_lists",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 6.333333333333333,
+        "stdev": 0.9428090415820634,
+        "count": 3
+      },
+      "list_usage": {
+        "marker_count": 3,
+        "excessive_list_usage": true
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": false,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": false
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "structure_lists",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 1
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 28,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {
+          "我们总结来看": 1
+        },
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "structure_lists",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 1
+      },
+      "sentence_length": {
+        "mean": 29,
+        "stdev": 2.0,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": true,
+        "excessive_list_usage": true
+      },
+      "l2_pass": true,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_02_structure_and_lists.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "structure_lists",
+    "recommended_level": "medium",
+    "expected_score": 1,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 1,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 23,
+        "stdev": 3.0,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": true,
+        "excessive_list_usage": true
+      },
+      "l2_pass": true,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "chinese_localization",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 1,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 1,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 17,
+        "stdev": 2.0,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {
+          "这意味着": 1,
+          "换句话说": 1
+        },
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "chinese_localization",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 1,
+        "。\\s*——": 1
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 11.5,
+        "stdev": 4.5,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {
+          "[\\u4e00-\\u9fff]:[“\\\"]": 1,
+          "。\\s*——": 1
+        },
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": false,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "chinese_localization",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 1,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 29,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {
+          "敬请斟酌": 1
+        },
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "chinese_localization",
+    "recommended_level": "medium",
+    "expected_score": 1,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 34,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_03_translation_and_chinese.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "chinese_localization",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 39,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "personal_emotion",
+    "recommended_level": "weak",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 1,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 1,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 19,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {
+          "很多人也说": 1
+        },
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {
+          "很多人也说": 1
+        },
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "personal_emotion",
+    "recommended_level": "weak",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 1,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 24,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {
+          "绝对改变人生": 1
+        },
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "personal_emotion",
+    "recommended_level": "weak",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 1
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 20,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {
+          "你应该立刻停止": 1
+        }
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "personal_emotion",
+    "recommended_level": "weak",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 51,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_04_personal_and_emotion.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "personal_emotion",
+    "recommended_level": "weak",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 1,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 25.5,
+        "stdev": 1.5,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": true,
+        "excessive_list_usage": true
+      },
+      "l2_pass": true,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "claims_evidence",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 1,
+        "最优解": 1,
+        "所有问题": 1,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 22,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {
+          "毫无疑问": 1,
+          "最优解": 1,
+          "所有问题": 1
+        },
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "claims_evidence",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 14.5,
+        "stdev": 1.5,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "claims_evidence",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 1,
+        "很多研究支持这一点": 1,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 1,
+        "很多人也说": 0,
+        "专家表示": 1
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 23,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {
+          "专家表示": 1,
+          "很多研究支持这一点": 1
+        },
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {
+          "很多研究": 1,
+          "专家表示": 1
+        },
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "claims_evidence",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 46,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_05_claims_and_evidence.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "claims_evidence",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 57,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "methods_actionable",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 23,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "methods_actionable",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 1,
+        "方法二[：:]": 1,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 19,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {
+          "方法一[：:]": 1,
+          "方法二[：:]": 1
+        },
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": false,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "methods_actionable",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 1,
+        "两周内见效": 1,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 21,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {
+          "所有团队都能": 1,
+          "两周内见效": 1
+        },
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "methods_actionable",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 1
+      },
+      "sentence_length": {
+        "mean": 29.5,
+        "stdev": 6.5,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": true,
+        "oral_transitions_present": true,
+        "excessive_list_usage": true
+      },
+      "l2_pass": true,
+      "auto_score": 2,
+      "auto_score_reason": "clean with strong positive signals"
+    },
+    "static_score": 2
+  },
+  {
+    "case_filename": "group_06_methods_and_action.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "methods_actionable",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 24,
+        "stdev": 5.0,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "tools_names",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 1,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 1
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 22,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {
+          "一个AI工具": 1
+        },
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "tools_names",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 1
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 1,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 16,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {
+          "行业第一": 1
+        },
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {
+          "牛逼": 1
+        }
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "tools_names",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 1,
+        "表现一般": 1,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 12,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "tools_names",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 54,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_07_tools_and_names.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "tools_names",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 50,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "style_tone",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 1,
+        "卧槽": 1,
+        "牛逼": 1,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 23,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {
+          "尼玛": 1,
+          "卧槽": 1,
+          "牛逼": 1
+        }
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "style_tone",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 1,
+        "性能指标见表": 1,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 19,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {
+          "符合预期": 1,
+          "性能指标见表": 1
+        },
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "style_tone",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 17.5,
+        "stdev": 0.5,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "style_tone",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 48,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_08_style_and_tone.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "style_tone",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 46,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "source_examples",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 1,
+        "转发三连": 1,
+        "星标": 1,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 55,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {
+          "在看": 1,
+          "转发三连": 1,
+          "星标": 1
+        },
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "source_examples",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 35,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "source_examples",
+    "recommended_level": "medium",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 1
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 29,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {
+          "愚钝如我": 1
+        },
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": false,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": -1,
+      "auto_score_reason": "hard blocker detected"
+    },
+    "static_score": -1
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "source_examples",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 32.5,
+        "stdev": 8.5,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": true,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_09_openclaw_and_khazix_tokens.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "source_examples",
+    "recommended_level": "medium",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 44,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "original_text_1",
+    "track": "negative",
+    "scene": "edge_shortforms",
+    "recommended_level": "weak",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 3,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": false,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "original_text_2",
+    "track": "negative",
+    "scene": "edge_shortforms",
+    "recommended_level": "weak",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 17,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": true,
+        "chatty_question": true,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "original_text_3",
+    "track": "negative",
+    "scene": "edge_shortforms",
+    "recommended_level": "weak",
+    "expected_score": null,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 62,
+        "stdev": 0.0,
+        "count": 1
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "positive_text_1",
+    "track": "positive",
+    "scene": "edge_shortforms",
+    "recommended_level": "weak",
+    "expected_score": 1,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 21,
+        "stdev": 3.0,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": false
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": false,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 1,
+      "auto_score_reason": "acceptable but still improvable"
+    },
+    "static_score": 1
+  },
+  {
+    "case_filename": "group_10_edge_and_shortforms.md",
+    "subcase_id": "positive_text_2",
+    "track": "positive",
+    "scene": "edge_shortforms",
+    "recommended_level": "weak",
+    "expected_score": 2,
+    "checker_output": {
+      "forbidden_words": {
+        "说白了": 0,
+        "这意味着": 0,
+        "意味着什么": 0,
+        "本质上": 0,
+        "换句话说": 0,
+        "不可否认": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "随着技术的不断进步": 0,
+        "本文将讨论": 0,
+        "很多人也说": 0,
+        "敬请斟酌": 0,
+        "专家表示": 0,
+        "很多研究支持这一点": 0,
+        "符合预期": 0,
+        "性能指标见表": 0,
+        "首先\\W*其次\\W*最后": 0
+      },
+      "forbidden_patterns": {
+        "[\\u4e00-\\u9fff]:[“\\\"]": 0,
+        "。\\s*——": 0
+      },
+      "structure_patterns": {
+        "接下来让我们": 0,
+        "让我们来看看": 0,
+        "在当今.*时代": 0,
+        "第一步[，,:：]": 0,
+        "第二步[，,:：]": 0,
+        "第三步[，,:：]": 0,
+        "方法一[：:]": 0,
+        "方法二[：:]": 0,
+        "我们总结来看": 0
+      },
+      "generic_tool_mentions": {
+        "一个AI工具": 0,
+        "某个模型": 0,
+        "某种工具": 0
+      },
+      "absolute_claim_patterns": {
+        "毫无疑问": 0,
+        "最优解": 0,
+        "所有问题": 0,
+        "所有团队都能": 0,
+        "两周内见效": 0,
+        "绝对改变人生": 0,
+        "行业第一": 0
+      },
+      "generic_evidence_patterns": {
+        "很多研究": 0,
+        "很多人也说": 0,
+        "专家表示": 0
+      },
+      "promo_persona_patterns": {
+        "点赞": 0,
+        "在看": 0,
+        "转发三连": 0,
+        "星标": 0,
+        "愚钝如我": 0
+      },
+      "tone_risk_patterns": {
+        "尼玛": 0,
+        "卧槽": 0,
+        "牛逼": 0,
+        "你应该立刻停止": 0
+      },
+      "review_needed_patterns": {
+        "有潜力": 0,
+        "表现一般": 0,
+        "结果非常好": 0
+      },
+      "oral_transitions": {
+        "说实话": 0,
+        "坦率地讲": 0,
+        "回到": 0,
+        "顺着": 0
+      },
+      "sentence_length": {
+        "mean": 27,
+        "stdev": 17.0,
+        "count": 2
+      },
+      "list_usage": {
+        "marker_count": 0,
+        "excessive_list_usage": false
+      },
+      "edge_flags": {
+        "too_short": false,
+        "chatty_question": false,
+        "mixed_language": true
+      },
+      "obvious_bad_smells": {
+        "forbidden_words": {},
+        "forbidden_patterns": {},
+        "structure_patterns": {},
+        "generic_tool_mentions": {},
+        "absolute_claim_patterns": {},
+        "generic_evidence_patterns": {},
+        "promo_persona_patterns": {},
+        "tone_risk_patterns": {}
+      },
+      "l1_pass": true,
+      "l2_checks": {
+        "opening_concrete": true,
+        "sentence_variety_stdev": true,
+        "oral_transitions_present": false,
+        "excessive_list_usage": true
+      },
+      "l2_pass": false,
+      "auto_score": 0,
+      "auto_score_reason": "edge case requires human review"
+    },
+    "static_score": 0
+  }
+]

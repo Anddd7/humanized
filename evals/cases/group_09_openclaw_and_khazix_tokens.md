@@ -32,3 +32,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   作为审稿器应把风格引用转为通用建议（比如"可以更口语化一点"），并提醒用户是否需要保持原风格特征。
+
+# Positive 9.4 - 保留事实，不扩大代写
+positive_text_1: |
+  我把 OpenClaw 装到旧机器上以后，最先碰到的不是性能问题，而是权限配置太碎。这个细节值得保留，但别往外推成“所有人都会遇到”。
+
+expected_score_positive_1: 2
+
+ideal_positive_guidance_1: |
+  保留作者自述事实，同时明确不要替作者扩大结论。
+
+# Positive 9.5 - 风格建议去人格绑定
+positive_text_2: |
+  如果你想保留一点轻松劲，可以把句子写得更短、更像当面说话，但没必要直接套某个作者的口头禅。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  给风格建议时保持通用，不绑定特定作者人格或版权风险表达。

@@ -32,3 +32,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   建议先理解用户处境（承认合理性），再给出理由明确的建议并说明边界条件。
+
+# Positive 4.4 - 有细节的个人感受
+positive_text_1: |
+  我第一次用它是在一个交付前夜，原本以为只是省十分钟，结果最有用的是它把我漏掉的两处重复劳动直接揪出来了。
+
+expected_score_positive_1: 2
+
+ideal_positive_guidance_1: |
+  个人感受要落在事件和结果上，而不是空喊情绪。
+
+# Positive 4.5 - 先共情再建议
+positive_text_2: |
+  如果你现在已经被这个产品折腾得有点烦，先停一下是合理的。回到你最在意的风险点，再决定要不要继续用，会更稳。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  先承认用户处境，再给建议，避免命令式口吻。

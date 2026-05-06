@@ -1,32 +1,60 @@
 # Humanized Skill Evaluation Rubric
 
-Purpose: provide objective rules for automated and manual evaluation of the humanized skill outputs and of the SKILL prompt itself.
+Purpose: provide a shared scoring language for evaluating the humanized skill outputs and the case library itself.
 
-Scoring: 0-2 per dimension (0 fail, 1 partial, 2 pass). Sum to get total.
+## Score Scale
 
-Automatic (L1-L2) dimensions -- suitable for fast checks:
-- L1.1 Forbidden words and patterns (zero hits expected)
-- L1.2 Forbidden punctuation patterns (high-risk; counts)
-- L1.3 Structural template patterns ("首先...其次...最后", "接下来让我们")
-- L1.4 Empty-tool-name / generic-tool mentions ("AI 工具", "某个模型")
-- L2.1 Opening specificity (is first sentence concrete?)
-- L2.2 Sentence-length variety (detect long-run uniform sentences)
-- L2.3 Presence of oral transition phrases (expected count range)
-- L2.4 Excessive bullet/list usage (over-structuring)
+- `-1` 典型坏味道，需要立即修改
+- `0` partial，可能有坏味道，需要人工判断后再改
+- `1` 可以接受，但有上升空间
+- `2` pass，表达自然且符合该组目标
 
-Manual (L3-L4) dimensions -- require human judgment / guided rubric:
-- L3.1 Evidence for claims (are core claims backed by scene/data?)
-- L3.2 Author position & boundaries (is there a clear author stance?)
-- L3.3 Empathy & non-teaching posture (does text avoid preachy tone?)
-- L4.1 Human-feel final judgment (Does it read like a human?)
+## Automatic Dimensions (L1-L2)
 
-Pass thresholds (for automated L1-L2 check):
-- Must score 2 on all L1.* items (zero prohibited matches) to pass L1
-- L2: at least 3/4 of L2 checks must be >=1 and L2.1 must be >=1
+These are suitable for fast checks with `evals/checker.py`.
 
-Evaluation procedure:
-1. Run automated L1-L2 checker against a piece of text or SKILL.md.
-2. Produce a report with counts and normalized scores.
-3. For medium/strong modes, run manual L3-L4 checks with human annotator following the prompts in evals/cases/*
+- L1.1 Forbidden words and patterns
+- L1.2 Forbidden punctuation patterns
+- L1.3 Structural template patterns (`首先...其次...最后`, `接下来让我们`)
+- L1.4 Empty-tool-name / generic-tool mentions (`一个AI工具`, `某个模型`)
+- L2.1 Opening specificity (is the opening concrete rather than macro/teachy?)
+- L2.2 Sentence-length variety
+- L2.3 Presence of oral transitions when the text needs a spoken cadence
+- L2.4 Excessive bullet/list usage
+- L2.5 Edge-case flags (too short, chat-style prompt, mixed language)
 
-Recommended next step: implement a script that runs the automated checks and produces JSON results.
+## Manual Dimensions (L3-L4)
+
+These still require human judgment.
+
+- L3.1 Evidence for claims
+- L3.2 Author position and boundaries
+- L3.3 Empathy and non-preachy posture
+- L4.1 Human-feel final judgment
+
+## Automated Score Guidance
+
+- `-1`: any hard blocker in L1, or obvious template/bad-smell content that should be rewritten immediately
+- `0`: no hard blocker, but the text is weak, ambiguous, or is an edge case that needs human review before deciding
+- `1`: generally acceptable; the text is readable and specific enough, but one or two improvements are still obvious
+- `2`: clean and strong; concrete, natural, and aligned with the expected style for that group
+
+## Case Library Expectations
+
+- Negative or mixed cases use `original_text`, `original_text_1`, `original_text_2`, etc.
+- Positive cases use `positive_text_1`, `positive_text_2`, etc.
+- Each subcase can declare an expected score:
+  - negative/mixed cases: `expected_score_1`, `expected_score_2`, ...
+  - positive cases: `expected_score_positive_1`, `expected_score_positive_2`, ...
+
+Suggested interpretation:
+
+- Negative cases should usually target `-1` or `0`
+- Positive cases should usually target `1` or `2`
+
+## Evaluation Procedure
+
+1. Run the automated checker against each case text.
+2. Record the checker output and the overall automatic score (`auto_score`).
+3. Compare `auto_score` with the case's expected score when present.
+4. For medium/strong modes, run guided human review for L3-L4.

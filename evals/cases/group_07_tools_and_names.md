@@ -32,3 +32,21 @@ expected_issues_3:
 
 ideal_output_guidance_3: |
   建议补充具体度量或样例说明"表现一般"的具体现象。
+
+# Positive 7.4 - 具体工具与行为
+positive_text_1: |
+  我们用的是 OpenRefine 做第一轮清洗，最省事的不是“自动化”三个字，而是它能把重复格式一次性归并掉。
+
+expected_score_positive_1: 2
+
+ideal_positive_guidance_1: |
+  写出具体工具和关键行为，比泛称“AI 工具”更可信。
+
+# Positive 7.5 - 克制评价
+positive_text_2: |
+  这个模型在摘要任务上还行，至少对 500 字以内的纪要，它能先帮我压掉明显重复句，但长文结构还是会飘。
+
+expected_score_positive_2: 2
+
+ideal_positive_guidance_2: |
+  评价要落在任务和表现上，不要空喊“很强”或“有潜力”。
