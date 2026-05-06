@@ -1,0 +1,13 @@
+Operational Mode: build
+
+Plan Summary:
+- Step 1: Build evaluation rules (rubric) and a case library under evals/.
+- Step 2: Add an automated L1-L2 checker to run "half evaluation" (fast, objective checks).
+- Step 3: Run the L1-L2 checks on the current SKILL.md to get a baseline.
+- Step 4: Perform the SKILL.md refactor (condense main skill, move deep rules to references/).
+- Step 5: Run the L1-L2 checks again on the refactored SKILL.md and verify improvement.
+- Step 6: Iterate: add more cases and expand evaluation to L3-L4 (manual / rubric-based).
+
+Notes:
+- This plan switches the operational mode from plan to build. Files will be created and modified.
+- Automated checks only cover mechanical L1-L2 rules. Human review required for L3-L4.

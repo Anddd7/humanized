@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "khazix-writer": {
+      "source": "KKKKhazix/khazix-skills",
+      "sourceType": "github",
+      "skillPath": "khazix-writer/SKILL.md",
+      "computedHash": "94aff4181751cb23a1ac22b2e757404de5d03e65c908c8fa3a2420aa6e7cfd2d"
+    },
+    "qiqing-liuyu": {
+      "source": "Lniosy/qiqing-liuyu",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "ede4c107b39c32ff4303e3e5889e3fc512cb841b450d90e343dbbbd916fde4a2"
+    }
+  }
+}
